@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es" class="h-full">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IA consciente – úsala con conciencia</title>
+  <meta name="description" content="Campaña de concientización: peligros y uso responsable de la Inteligencia Artificial" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fff1f2', 100: '#ffe4e6', 200: '#fecdd3', 300: '#fda4af', 400: '#fb7185', 500: '#f43f5e', 600: '#e11d48', 700: '#be123c', 800: '#9f1239', 900: '#881337'
+            },
+            cyber: { 300: '#7dd3fc', 400: '#38bdf8', 500: '#0ea5e9', 600: '#0284c7', 700: '#0369a1' }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial; }
+    .reveal{ opacity:0; transform:translateY(16px); transition:opacity .8s ease, transform .8s ease }
+    .reveal.in{ opacity:1; transform:none }
+  </style>
+</head>
+<body class="min-h-full bg-slate-950 text-slate-100 selection:bg-brand-700/30">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-slate-950/70 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-16 flex items-center justify-between">
+        <a href="#" class="flex items-center gap-3" aria-label="Inicio">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white font-extrabold">IA</span>
+          <span class="font-semibold">IA consciente</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a class="hover:text-brand-400" href="#desafio">Riesgos</a>
+          <a class="hover:text-brand-400" href="#equilibrio">Equilibrio</a>
+          <a class="hover:text-brand-400" href="#recursos">Recursos</a>
+          <a class="hover:text-brand-400" href="#cta">Sumate</a>
+        </nav>
+        <a href="#cta" class="ml-4 inline-flex items-center gap-2 rounded-xl bg-brand-600 px-4 py-2 text-white text-sm font-semibold shadow-sm hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-400">Participar</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO: poster embebido -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-slate-950 via-slate-900 to-black"></div>
+    <div class="absolute -top-32 -left-32 h-96 w-96 rounded-full blur-3xl bg-brand-600/20"></div>
+    <div class="absolute -bottom-32 -right-32 h-96 w-96 rounded-full blur-3xl bg-cyber-500/20"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div class="reveal">
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">INTELIGENCIA ARTIFICIAL</h1>
+          <p class="mt-2 text-cyber-400 font-semibold tracking-wide">ÚSALA CON CONCIENCIA</p>
+          <p class="mt-6 text-lg text-slate-300">La IA es una herramienta. El criterio humano es esencial. Equilibrá <span class="text-brand-400 font-semibold">potencia</span> y <span class="text-cyber-400 font-semibold">responsabilidad</span> en cada decisión.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#desafio" class="rounded-xl bg-brand-600 text-white px-5 py-3 text-sm font-semibold hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-400">Ver riesgos</a>
+            <a href="#equilibrio" class="rounded-xl border border-slate-700 px-5 py-3 text-sm font-semibold text-slate-200 hover:border-slate-500">Buenas prácticas</a>
+          </div>
+        </div>
+        <div class="reveal">
+          <figure class="relative aspect-[2/3] w-full overflow-hidden rounded-3xl shadow-2xl ring-1 ring-slate-800">
+            <!-- IMPORTANTE: coloca el archivo IA.png en la misma carpeta que este HTML -->
+            <img src="ia.png" alt="Póster de campaña: Inteligencia Artificial, úsala con conciencia" class="h-full w-full object-cover" />
+           
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RIESGOS / DESAFÍO -->
+  <section id="desafio" class="py-16 sm:py-24 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="md:col-span-1 reveal">
+          <h2 class="text-2xl sm:text-3xl font-bold">Riesgos del uso imprudente</h2>
+          <p class="mt-3 text-slate-300">Glitches informativos, sesgos, alucinaciones y violaciones de privacidad. Conocerlos es el primer paso para mitigarlos.</p>
+        </div>
+        <div class="md:col-span-2 grid sm:grid-cols-3 gap-6 reveal">
+          <div class="rounded-2xl border border-slate-800 p-5 hover:shadow-md/20 hover:border-slate-600 transition">
+            <div class="h-10 w-10 rounded-lg bg-brand-600/20 text-brand-400 inline-flex items-center justify-center font-bold">1</div>
+            <h3 class="mt-4 font-semibold">Desinformación</h3>
+            <p class="mt-1 text-sm text-slate-300">Resultados verosímiles pero incorrectos. Validá fuentes.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 p-5 hover:shadow-md/20 hover:border-slate-600 transition">
+            <div class="h-10 w-10 rounded-lg bg-brand-600/20 text-brand-400 inline-flex items-center justify-center font-bold">2</div>
+            <h3 class="mt-4 font-semibold">Sesgos</h3>
+            <p class="mt-1 text-sm text-slate-300">Datos sesgados → decisiones injustas. Analizá contexto.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 p-5 hover:shadow-md/20 hover:border-slate-600 transition">
+            <div class="h-10 w-10 rounded-lg bg-brand-600/20 text-brand-400 inline-flex items-center justify-center font-bold">3</div>
+            <h3 class="mt-4 font-semibold">Privacidad</h3>
+            <p class="mt-1 text-sm text-slate-300">Protegé datos sensibles y cumplí normativa vigente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUILIBRIO -->
+  <section id="equilibrio" class="py-16 sm:py-24 bg-gradient-to-b from-slate-950 to-black">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div class="reveal">
+          <h2 class="text-2xl sm:text-3xl font-bold">Tecnología + Criterio humano</h2>
+          <p class="mt-3 text-slate-300">El equilibrio garantiza decisiones informadas y responsables. La IA potencia el trabajo, pero la última palabra la tenés vos.</p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-300">
+            <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 rounded-full bg-brand-600"></span> Verificá fuentes y datos</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 rounded-full bg-brand-600"></span> Aplicá criterios éticos y legales</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2.5 w-2.5 rounded-full bg-brand-600"></span> Documentá decisiones y límites</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="relative mx-auto max-w-md">
+            <svg viewBox="0 0 360 260" class="w-full drop-shadow-sm" role="img" aria-labelledby="title desc">
+              <title id="title">Equilibrio entre IA y Profesionales</title>
+              <desc id="desc">Una balanza equilibrada con IA y Criterio Humano</desc>
+              <defs>
+                <linearGradient id="bar" x1="0" x2="1">
+                  <stop offset="0%" stop-color="#f43f5e"/>
+                  <stop offset="100%" stop-color="#0ea5e9"/>
+                </linearGradient>
+              </defs>
+              <rect x="40" y="220" width="280" height="16" rx="8" fill="#1f2937"></rect>
+              <rect x="170" y="80" width="20" height="140" rx="10" fill="#334155"></rect>
+              <rect x="60" y="120" width="240" height="14" rx="7" fill="url(#bar)"></rect>
+              <g>
+                <rect x="40" y="140" width="100" height="10" rx="5" fill="#334155"></rect>
+                <circle cx="90" cy="180" r="30" fill="#f43f5e" opacity="0.15" />
+                <text x="90" y="182" text-anchor="middle" font-size="16" fill="#f43f5e" font-weight="700">IA</text>
+              </g>
+              <g>
+                <rect x="220" y="140" width="100" height="10" rx="5" fill="#334155"></rect>
+                <circle cx="270" cy="180" r="30" fill="#0ea5e9" opacity="0.15" />
+                <text x="270" y="182" text-anchor="middle" font-size="14" fill="#0ea5e9" font-weight="700">Criterio</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECURSOS -->
+  <section id="recursos" class="py-16 sm:py-24 bg-slate-950">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto reveal">
+        <h2 class="text-2xl sm:text-3xl font-bold">Recursos prácticos</h2>
+        <p class="mt-3 text-slate-300">Guías y plantillas para prompts, validación y control de calidad.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6 reveal">
+        <article class="group rounded-3xl border border-slate-800 overflow-hidden hover:shadow-lg/10 hover:border-slate-600 transition p-5">
+          <h3 class="font-semibold">Checklist de verificación</h3>
+          <p class="mt-1 text-sm text-slate-300">Fuentes, sesgos, privacidad y contexto.</p>
+          <a href="#cta" class="mt-4 inline-flex items-center gap-2 text-cyber-400 hover:text-cyber-300 font-semibold text-sm">Descargar →</a>
+        </article>
+        <article class="group rounded-3xl border border-slate-800 overflow-hidden hover:shadow-lg/10 hover:border-slate-600 transition p-5">
+          <h3 class="font-semibold">Plantilla de prompt</h3>
+          <p class="mt-1 text-sm text-slate-300">Estructura para objetivos, límites y criterios de éxito.</p>
+          <a href="#cta" class="mt-4 inline-flex items-center gap-2 text-cyber-400 hover:text-cyber-300 font-semibold text-sm">Ver →</a>
+        </article>
+        <article class="group rounded-3xl border border-slate-800 overflow-hidden hover:shadow-lg/10 hover:border-slate-600 transition p-5">
+          <h3 class="font-semibold">Buenas prácticas</h3>
+          <p class="mt-1 text-sm text-slate-300">Casos por disciplina: medicina, hotelería, educación.</p>
+          <a href="#cta" class="mt-4 inline-flex items-center gap-2 text-cyber-400 hover:text-cyber-300 font-semibold text-sm">Explorar →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="py-16 sm:py-24 bg-black">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold reveal">Sumate a la conversación</h2>
+      <p class="mt-3 text-slate-300 reveal">Compartí buenas prácticas y materiales de tu disciplina para un uso responsable de la IA.</p>
+      <form class="mt-8 grid sm:grid-cols-[1fr_auto] gap-3 max-w-2xl mx-auto reveal" onsubmit="event.preventDefault(); this.reset(); alert('¡Gracias por sumarte!');">
+        <label for="email" class="sr-only">Email</label>
+        <input id="email" type="email" required placeholder="Tu email" class="w-full rounded-xl border border-slate-700 bg-slate-900 text-slate-100 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-cyber-500" />
+        <button class="rounded-xl bg-brand-600 px-6 py-3 text-white font-semibold hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-400">Enviar</button>
+      </form>
+      <p class="mt-3 text-xs text-slate-500">Promovemos un uso consciente, ético y profesional de la IA.</p>
+    </div>
+  </section>
+
+  <footer class="py-10 border-t border-slate-800 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-slate-500">© <span id="year"></span> IA consciente. Todos los derechos reservados.</p>
+      <nav class="flex items-center gap-6 text-sm">
+        <a class="hover:text-brand-400" href="#desafio">Riesgos</a>
+        <a class="hover:text-brand-400" href="#equilibrio">Equilibrio</a>
+        <a class="hover:text-brand-400" href="#recursos">Recursos</a>
+        <a class="hover:text-brand-400" href="#cta">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); }) }, { threshold: .18 });
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  </script>
+</body>
+</html>
